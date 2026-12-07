@@ -19,5 +19,9 @@ function queryf_to_string(
   HH\FormatString<ToString\Sql> $format,
   mixed ...$args
 )[]: string {
-  return SqlQueryf\render_hh_lib_sql_style_pack(queryf($format, ...$args));
+  $pack = SqlQueryf\HipHopLibSqlQueryPack::createWithoutTypechecking_UNSAFE(
+    HH4Shim\to_mixed($format) as string,
+    vec($args),
+  );
+  return SqlQueryf\render_hh_lib_sql_style_pack($pack);
 }
