@@ -3,7 +3,7 @@
   "description": "Render queryf-style SQL queries to strings for logging and debugging",
   "license": "MIT",
   "require": {
-    "hhvm": ">=4.153",
+    "hhvm": ">=5",
     "hershel-theodore-layton/hhvm-four-shim": "<1",
     "hershel-theodore-layton/pragma": "<1"
   },
